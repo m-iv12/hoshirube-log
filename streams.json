@@ -15163,5 +15163,19 @@
   "own": true,
   "game": "Apartment 3502 | 3502号室",
   "collabs": []
+ },
+ {
+  "id": "A5ayISSUdgQ",
+  "title": "【#にじクアドラ】TEAM KANAE 顔合わせLOL【星導ショウ/にじさんじ】",
+  "kind": "stream",
+  "status": "live",
+  "start": "2026-12-02T12:28:17Z",
+  "end": null,
+  "url": "https://www.youtube.com/watch?v=A5ayISSUdgQ",
+  "thumb": "https://i.ytimg.com/vi/A5ayISSUdgQ/mqdefault.jpg?v=6b100e1b",
+  "channel": "星導ショウ / Hoshirube Sho【にじさんじ】",
+  "own": true,
+  "game": "にじクアドラ",
+  "collabs": []
  }
 ]
