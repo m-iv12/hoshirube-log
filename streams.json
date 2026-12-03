@@ -15191,5 +15191,19 @@
   "own": true,
   "game": "テツるべnosh",
   "collabs": []
+ },
+ {
+  "id": "yDe1wqG9xgM",
+  "title": "【#にじクアドラ】TEAM KANAE 今日も練習します【星導ショウ/にじさんじ】",
+  "kind": "stream",
+  "status": "live",
+  "start": "2026-12-03T13:12:10Z",
+  "end": null,
+  "url": "https://www.youtube.com/watch?v=yDe1wqG9xgM",
+  "thumb": "https://i.ytimg.com/vi/yDe1wqG9xgM/mqdefault.jpg?v=6b1168a3",
+  "channel": "星導ショウ / Hoshirube Sho【にじさんじ】",
+  "own": true,
+  "game": "にじクアドラ",
+  "collabs": []
  }
 ]
