@@ -13868,9 +13868,9 @@
   "url": "https://www.youtube.com/watch?v=hQh9-svcKwU",
   "thumb": "https://i.ytimg.com/vi/hQh9-svcKwU/mqdefault.jpg?v=6b12b9e6",
   "kind": "stream",
-  "status": "live",
+  "status": "done",
   "start": "2026-12-04T13:09:44Z",
-  "end": null,
+  "end": "2026-12-04T17:54:58Z",
   "own": true
  }
 }
