@@ -15219,5 +15219,19 @@
   "own": true,
   "game": "にじクアドラ",
   "collabs": []
+ },
+ {
+  "id": "sdi2hvbptZQ",
+  "title": "【#にじクアドラ】TEAM KANAE 本番ヤスオいきます【星導ショウ/にじさんじ】",
+  "kind": "stream",
+  "status": "live",
+  "start": "2026-12-05T05:14:12Z",
+  "end": null,
+  "url": "https://www.youtube.com/watch?v=sdi2hvbptZQ",
+  "thumb": "https://i.ytimg.com/vi/sdi2hvbptZQ/mqdefault.jpg?v=6b139c9c",
+  "channel": "星導ショウ / Hoshirube Sho【にじさんじ】",
+  "own": true,
+  "game": "にじクアドラ",
+  "collabs": []
  }
 ]
