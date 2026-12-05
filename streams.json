@@ -15233,5 +15233,33 @@
   "own": true,
   "game": "にじクアドラ",
   "collabs": []
+ },
+ {
+  "id": "_LfMGrVPgOg",
+  "title": "【LoL】あの伝説の星導さんとduoランク【叢雲カゲツ/にじさんじ】",
+  "kind": "stream",
+  "status": "upcoming",
+  "start": "2026-12-05T13:30:00Z",
+  "end": null,
+  "url": "https://www.youtube.com/watch?v=_LfMGrVPgOg",
+  "thumb": "https://i.ytimg.com/vi/_LfMGrVPgOg/mqdefault.jpg?v=6b140af9",
+  "channel": "叢雲カゲツ / Murakumo Kagetsu【にじさんじ】",
+  "own": false,
+  "game": "LoL",
+  "collabs": []
+ },
+ {
+  "id": "KqU_w7pb8g8",
+  "title": "【歌ってみた】アンハッピーリフレイン/星導ショウ",
+  "kind": "stream",
+  "status": "upcoming",
+  "start": "2026-12-06T12:00:00Z",
+  "end": null,
+  "url": "https://www.youtube.com/watch?v=KqU_w7pb8g8",
+  "thumb": "https://i.ytimg.com/vi/KqU_w7pb8g8/mqdefault.jpg",
+  "channel": "星導ショウ / Hoshirube Sho【にじさんじ】",
+  "own": true,
+  "game": "歌ってみた",
+  "collabs": []
  }
 ]
