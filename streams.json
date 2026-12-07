@@ -15277,17 +15277,23 @@
   "collabs": []
  },
  {
-  "id": "9GFxkkOyN7o",
-  "title": "【APEX】緊急で動画回してるんですけど... w/不破湊 さん 星導 さん 【叢雲カゲツ/にじさんじ】",
+  "id": "kRAb-zNbWZ0",
+  "title": "【APEX】緊急で話題のゲームをプレイさせていただきます【星導ショウ/にじさんじ】",
   "kind": "stream",
-  "status": "upcoming",
-  "start": "2026-12-07T15:15:00Z",
+  "status": "live",
+  "start": "2026-12-07T15:30:40Z",
   "end": null,
-  "url": "https://www.youtube.com/watch?v=9GFxkkOyN7o",
-  "thumb": "https://i.ytimg.com/vi/9GFxkkOyN7o/mqdefault.jpg?v=6b16ca17",
-  "channel": "叢雲カゲツ / Murakumo Kagetsu【にじさんじ】",
-  "own": false,
+  "url": "https://www.youtube.com/watch?v=kRAb-zNbWZ0",
+  "thumb": "https://i.ytimg.com/vi/kRAb-zNbWZ0/mqdefault.jpg?v=6b16cf8f",
+  "channel": "星導ショウ / Hoshirube Sho【にじさんじ】",
+  "own": true,
   "game": "APEX",
-  "collabs": []
+  "collabs": [
+   {
+    "channel": "叢雲カゲツ / Murakumo Kagetsu【にじさんじ】",
+    "title": "【APEX】緊急で動画回してるんですけど... w/不破湊 さん 星導 さん 【叢雲カゲツ/にじさんじ】",
+    "url": "https://www.youtube.com/watch?v=9GFxkkOyN7o"
+   }
+  ]
  }
 ]
