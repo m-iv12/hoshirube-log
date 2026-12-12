@@ -15309,5 +15309,19 @@
   "own": true,
   "game": "恐応研式 恐怖診断",
   "collabs": []
+ },
+ {
+  "id": "oh6NeC5FH-U",
+  "title": "【APEX】おや！？星導ショウのようすが……！（ソロ）【星導ショウ/にじさんじ】",
+  "kind": "stream",
+  "status": "upcoming",
+  "start": "2026-12-12T12:30:00Z",
+  "end": null,
+  "url": "https://www.youtube.com/watch?v=oh6NeC5FH-U",
+  "thumb": "https://i.ytimg.com/vi/oh6NeC5FH-U/mqdefault.jpg?v=6b1d36da",
+  "channel": "星導ショウ / Hoshirube Sho【にじさんじ】",
+  "own": true,
+  "game": "APEX",
+  "collabs": []
  }
 ]
