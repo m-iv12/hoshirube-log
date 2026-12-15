@@ -15351,5 +15351,19 @@
   "own": true,
   "game": "Midnight Yakiniku | 深夜焼肉",
   "collabs": []
+ },
+ {
+  "id": "QoZQGvqPzMo",
+  "title": "【REC:REWIND】逆ループホラーってなんだ…？【星導ショウ/にじさんじ】",
+  "kind": "stream",
+  "status": "upcoming",
+  "start": "2026-12-15T12:30:00Z",
+  "end": null,
+  "url": "https://www.youtube.com/watch?v=QoZQGvqPzMo",
+  "thumb": "https://i.ytimg.com/vi/QoZQGvqPzMo/mqdefault.jpg?v=6b212785",
+  "channel": "星導ショウ / Hoshirube Sho【にじさんじ】",
+  "own": true,
+  "game": "REC:REWIND",
+  "collabs": []
  }
 ]
