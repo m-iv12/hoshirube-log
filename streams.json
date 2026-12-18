@@ -15365,5 +15365,19 @@
   "own": true,
   "game": "REC:REWIND",
   "collabs": []
+ },
+ {
+  "id": "xlzBcClRb4A",
+  "title": "【マリオカート ワールド】#格付けマリカ 一流運転手です【星導ショウ/にじさんじ】",
+  "kind": "stream",
+  "status": "upcoming",
+  "start": "2026-12-18T11:00:00Z",
+  "end": null,
+  "url": "https://www.youtube.com/watch?v=xlzBcClRb4A",
+  "thumb": "https://i.ytimg.com/vi/xlzBcClRb4A/mqdefault.jpg?v=6b250e6a",
+  "channel": "星導ショウ / Hoshirube Sho【にじさんじ】",
+  "own": true,
+  "game": "マリオカート ワールド",
+  "collabs": []
  }
 ]
